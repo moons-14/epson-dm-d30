@@ -38,7 +38,8 @@
     "prepublishOnly": "bun run typecheck && bun test && bun run build",
     "hello": "bun examples/hello.ts",
     "demo": "bun examples/demo.ts",
-    "graphics": "bun examples/graphics.ts"
+    "graphics": "bun examples/graphics.ts",
+    "christmas": "bun examples/christmas.ts"
   },
   "dependencies": {
     "@types/w3c-web-usb": "^1.0.14"
