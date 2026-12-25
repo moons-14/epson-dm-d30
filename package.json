@@ -1,0 +1,60 @@
+{
+  "name": "epson-dm-d30",
+  "version": "0.1.0",
+  "description": "EPSON カスタマーディスプレイ DM-D30 を USB で制御する TypeScript ライブラリ（文字・漢字・160×32 ドットの全画面描画）",
+  "keywords": ["epson", "dm-d30", "customer-display", "pos", "escpos", "webusb", "usb", "lcd"],
+  "license": "MIT",
+  "author": "moons-14 <moons@moons14.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moons-14/epson-dm-d30.git"
+  },
+  "homepage": "https://github.com/moons-14/epson-dm-d30#readme",
+  "bugs": {
+    "url": "https://github.com/moons-14/epson-dm-d30/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./node": {
+      "types": "./dist/node.d.ts",
+      "default": "./dist/node.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "rm -rf dist && bun --bun tsc -p tsconfig.build.json",
+    "typecheck": "bun check",
+    "test": "bun test",
+    "prepublishOnly": "bun run typecheck && bun test && bun run build",
+    "hello": "bun examples/hello.ts",
+    "demo": "bun examples/demo.ts",
+    "graphics": "bun examples/graphics.ts"
+  },
+  "dependencies": {
+    "@types/w3c-web-usb": "^1.0.14"
+  },
+  "peerDependencies": {
+    "usb": "^3.3.1"
+  },
+  "peerDependenciesMeta": {
+    "usb": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "usb": "^3.3.1"
+  }
+}
