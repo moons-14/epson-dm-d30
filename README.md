@@ -485,6 +485,7 @@ bun run demo      # 輝度・点滅・反転・流れる文字・ウィンドウ
 bun run graphics  # 全画面の図形描画とアニメーション
 bun run christmas # クリスマスツリーと雪のアニメーション（Ctrl+C で終了）
 bun run aquarium  # 魚が泳ぐ水族館のアニメーション（Ctrl+C で終了）
+bun run power-cost # 電気代の表示（仮の値。Ctrl+C で終了）
 ```
 
 | ファイル | 内容 |

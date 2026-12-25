@@ -40,7 +40,8 @@
     "demo": "bun examples/demo.ts",
     "graphics": "bun examples/graphics.ts",
     "christmas": "bun examples/christmas.ts",
-    "aquarium": "bun examples/aquarium.ts"
+    "aquarium": "bun examples/aquarium.ts",
+    "power-cost": "bun examples/power-cost.ts"
   },
   "dependencies": {
     "@types/w3c-web-usb": "^1.0.14"
